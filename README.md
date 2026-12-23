@@ -1,20 +1,27 @@
 # Hi 👋, I'm Abdul Qadir
 
-### A passionate frontend developer
+**Frontend-focused Software Engineer** with **5+ years of experience** building production web and mobile applications using **React.js, Next.js, TypeScript, and React Native** — backed by **Express.js & NestJS** when shipping end-to-end.
 
-- 🔭 I'm currently working on **a Mern Stack Project**
+- 🌐 **Portfolio:** [qadirx.dev](https://www.qadirx.dev/)
+- 💼 **LinkedIn:** [linkedin.com/in/abdulqadirjafrani](https://www.linkedin.com/in/abdulqadirjafrani/)
+- 📫 **Email:** abdulqadir5283742@outlook.com
+- 📍 **Location:** Karachi, Pakistan
 
-- 🌱 I'm currently learning **Nest.js**
+---
 
-- 👯 I'm looking to collaborate on **open source projects**
+### 🚀 Featured Production Work
+- **Combined Arms (US Veteran Support Platform)** — Next.js + TypeScript web portals
+  - [Admin Portal](https://adminportal.combinedarms.us) · [Partner Portal](https://partnerportal.combinedarms.us) · [Veteran Portal](https://veteranportal.combinedarms.us)
+- **Smart Food Freshness AI** — React Native, Expo, TensorFlow Lite & Firebase mobile app for on-device freshness prediction ([Repo](https://github.com/qadirx5283742/FoodFreshnessAI-ReactNative))
+- **WheatherApp** — Responsive Weather Dashboard ([Live Demo](https://wheatherapp-steel.vercel.app) · [Repo](https://github.com/qadirx5283742/WheatherApp))
 
-- 💬 Ask me about **React, Node.js, Typescript, Javascript, Next.js, Tailwind CSS**
+---
 
-- 📫 How to reach me **abdulqadir5283742@outlook.com**
-
-- 👨‍💻 All of my projects are available at **[https://qadirx-portfolio.vercel.app/](https://qadirx-portfolio.vercel.app/)**
-
-- 📄 Know about my experiences **[https://qadirx-portfolio.vercel.app/](https://qadirx-portfolio.vercel.app/)**
+### 🛠️ Tech Stack
+- **Frontend:** React.js, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux Toolkit, HTML5, CSS3
+- **Mobile:** React Native, Expo, Firebase, Supabase
+- **Backend (Bonus):** Node.js, Express.js, NestJS, MongoDB, PostgreSQL, REST APIs, JWT, Zod
+- **Design & Tools:** Figma, Git, Vercel, Docker, n8n, Ollama, AI-assisted engineering (Cursor, Claude Code)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
